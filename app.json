@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "fetotrack",
+    "slug": "fetotrack",
+    "version": "1.0.0",
+    "web": {
+      "favicon": "./assets/fetotrack.png"
+    },
+    "experiments": {
+      "tsconfigPaths": true
+    },
+    "plugins": [],
+    "scheme": "fetotrack",
+    "orientation": "portrait",
+    "icon": "./assets/fetotrack.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/fetotrack.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/fetotrack.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.muzammilaxe.fetotrack"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "123ac2ae-13e2-4842-86db-434c00f21b58"
+      }
+    }
+  }
+}
